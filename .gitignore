@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local env / secrets
+.env
+.env.*
+
+# Runtime outputs (regenerable)
+roga/output/
+roga/results/
+roga/eval_results/
+roga/shadow_tool/
+roga/tool_box/
+roga/tool_vector_index/
+
+# Dataset collection helpers (not needed for artifact reproduction)
+benchmarks/SheetCopilot_full/collecting_scripts/
+
+# LLM server local debug artifacts
+llm_server/request_config*
+llm_server/response_config*
+llm_server/response*
+llm_server/test_*.json
+llm_server/*.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
+*.swp
